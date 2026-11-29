@@ -12438,7 +12438,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libstagefright_foundation",
                 "libcutils",
-                "libdolbyottcameracontrol",
+                "libdolbyottcameracontrol_odm",
                 "libhidlbase",
                 "libnativewindow",
                 "libdolbyeglcore",
@@ -12504,7 +12504,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libEGL",
                 "libGLESv3",
-                "libdolbyottcameracontrol",
+                "libdolbyottcameracontrol_odm",
                 "libutils",
                 "libcutils",
                 "libui",
@@ -12521,7 +12521,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libdolbyottcameracontrol",
+    name: "libdolbyottcameracontrol_odm",
+    stem: "libdolbyottcameracontrol",
     owner: "oneplus",
     strip: {
         none: true,

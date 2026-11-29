@@ -747,7 +747,7 @@ PRODUCT_PACKAGES += \
     libdolbydecoderprocessor \
     libdolbyeglcore \
     libdolbyencoderprocessor \
-    libdolbyottcameracontrol \
+    libdolbyottcameracontrol_odm \
     libdpaservice \
     libolc_vnd \
     liboplus_service \
